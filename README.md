@@ -34,7 +34,7 @@ Technology
 
 Repository & Security
 
-This repository is private and is used to maintain the Dark Legion Store project.
+This repository is public and is used to maintain the Dark Legion Store project.
 
 The website is publicly accessible, while the source code and project configuration remain private.
 
