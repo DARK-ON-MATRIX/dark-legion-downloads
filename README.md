@@ -34,7 +34,8 @@ Technology
 
 Repository & Security
 
-This repository is public and is used to maintain the Dark Legion Store project.
+This repository is public and provides access to the official application releases distributed by Dark Legion Production.
+APK and WGT downloads are available through GitHub Releases. Private projects and development resources remain protected.
 
 The website is publicly accessible, while the source code and project configuration remain private.
 
